@@ -1,5 +1,5 @@
 context:
-  version: "3.2.0"
+  version: "3.3.0"
 
 package:
   name: jaq
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/01mf02/jaq/archive/v${{ version }}.tar.gz
-  sha256: 5478dd880f98abe4fdf13e7c38289aaa98b25e063ba40e8b9e69b22e2dc64ce7
+  sha256: f2a6168b05da2bf512d3da51f64cf6f087acbfbed00ca968bc80b908e4a88259
 
 build:
   number: 0
